@@ -1,0 +1,6 @@
+{
+  "name": "Miles Mobile Mechanics",
+  "description": "Professional mobile automotive repair, on-site diagnostics, battery replacement, brake repair, and emergency roadside assistance serving Hodgenville, KY, and surrounding communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
